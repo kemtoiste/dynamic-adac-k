@@ -1,0 +1,6 @@
+{
+  "name": "Ada Kapsül",
+  "description": "Samsung için ön kamera yanında çalışan, müzik çalar, bildirim, şarj durumu ve ekran rengine uyumlu hafif Dynamic Island uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

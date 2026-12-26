@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Ada Kapsül</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Genel</string>
+    <string name="nav_media">Medya</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Top header / status -->
+    <string name="subtitle_active">Aktif</string>
+    <string name="subtitle_paused">Kapalı</string>
+    <string name="island_cd">Dinamik ada kapsülü</string>
+
+    <!-- Notification Channel -->
+    <string name="notif_channel_id">ada_kapsul_alerts</string>
+    <string name="notif_channel_name">Ada Kapsül Uyarıları</string>
+    <string name="notif_channel_desc">Şarj durumu, sayaç ve yerel hatırlatma bildirimleri</string>
+
+    <!-- Media fallback -->
+    <string name="media_no_track">Parça seçilmedi</string>
+    <string name="media_external_hint">Dış oynatıcı kontrolü hazır</string>
+</resources>
